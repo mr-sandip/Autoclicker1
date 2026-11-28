@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Easy Auto Clicker</string>
+    <string name="service_desc">Performs taps at the points you place, only while you press play.</string>
+</resources>
